@@ -37,10 +37,7 @@ export default function Command() {
         value={inputText}
         onChange={setInputText}
       />
-      <Form.Description
-        title="Encoded Result"
-        text={encodedText || "Enter text above to see encoded result"}
-      />
+      <Form.Description title="Encoded Result" text={encodedText || "Enter text above to see encoded result"} />
       <Form.Description text="" />
     </Form>
   );
